@@ -29,10 +29,10 @@ Drawing numbers read `14-295-tt-sss`: tt the kind of drawing (02 schematic, 06 c
 - [1994 - Renaisance - [DWG 14-295-02-001] - OPTO-ISOLATOR ASSEMBLY SCHEMA TIC.jpg](https://github.com/WardBeckSystems/CONSOLE.MODEL.R-series-Renaissance/blob/HEAD/Renaisance/1994%20-%20Renaisance%20-%20%5BDWG%2014-295-02-001%5D%20-%20OPTO-ISOLATOR%20ASSEMBLY%20SCHEMA%20TIC.jpg) · `CONSOLE.MODEL.R-series-Renaissance`
 - [XSA14295.DWG](https://github.com/WardBeckSystems/Engineering/blob/HEAD/H%20drive/SA14-XXX/SA14-295/ISS1/XSA14295.DWG) — 14-295-02-001 · `Engineering`
 - [XSA14295.DWG](https://github.com/WardBeckSystems/Engineering/blob/HEAD/H%20drive/SA14-XXX/SA14-295/XSA14295.DWG) — 14-295-02-001 · `Engineering`
-- B14-295-02-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- [DWG 14-295-02-001].jpg · `RECOVERY.WBSPS-Not-Uploaded`
 - [1994 - Renaisance - [DWG 14-295-06-001] - OPTO-ISOLATOR ASSEMBLY COMPONENT LAYOUT.jpg](https://github.com/WardBeckSystems/CONSOLE.MODEL.R-series-Renaissance/blob/HEAD/Renaisance/1994%20-%20Renaisance%20-%20%5BDWG%2014-295-06-001%5D%20-%20OPTO-ISOLATOR%20ASSEMBLY%20COMPONENT%20LAYOUT.jpg) · `CONSOLE.MODEL.R-series-Renaissance`
 - [14-295L.DWG](https://github.com/WardBeckSystems/Engineering/blob/HEAD/H%20drive/SA14-XXX/SA14-295/14-295L.DWG) — 14-295-06-001 · `Engineering`
-- B14-295-06-001.jpg · `RECOVERY.WBSPS-Not-Uploaded`
+- [DWG 14-295-06-001].jpg · `RECOVERY.WBSPS-Not-Uploaded`
 
 ---
 © Ward-Beck Systems (Ward-Beck.com - Ward-Beck.ca) · archive by Anthony Peter Kuzub · [WBSps.ca](https://WBSps.ca) · [WBSps.Kuzub.com](https://WBSps.Kuzub.com)
