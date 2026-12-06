@@ -13,8 +13,8 @@ Ward-Beck Systems sub-assembly SA14-295. A circuit-board assembly used inside mo
 
 ## Boards
 
-- `14-295`
-- `14-295 - SA14-295`
+- [14-295](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-295/)
+- [14-295 - SA14-295](https://wardbecksystems.github.io/WBSps.ca/Engineering/PCB/14-295%20-%20SA14-295/)
 
 ## Variants
 
